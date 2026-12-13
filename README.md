@@ -5,6 +5,12 @@ Elias Varga atravessa três estágios em busca da semente de ignição. Na branc
 jogador prepara uma cidade para o próximo apagão. O combate se baseia na `safe`,
 a versão da Parte 1.
 
+## Capturas de tela
+
+| Menu principal | Cinturão das Cinzas |
+| --- | --- |
+| ![Menu principal](docs/screenshots/menu-principal.png) | ![Cinturão das Cinzas](docs/screenshots/estagio-1-onda.png) |
+
 ## Requisitos e execução
 
 - **Godot 4.7.2** (verificado; o código dos módulos também tem verificações em 4.8).
