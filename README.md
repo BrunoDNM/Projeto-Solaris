@@ -5,6 +5,12 @@ Elias Varga atravessa três estágios em busca da semente de ignição. Na branc
 jogador prepara uma cidade para o próximo apagão. O combate se baseia na `safe`,
 a versão da Parte 1.
 
+## Baixar o jogo
+
+- **Windows x64:** [ApagaoSolar-Windows-x64.exe](https://github.com/BrunoDNM/Projeto-Solaris/releases/download/v1.0.0/ApagaoSolar-Windows-x64.exe)
+- **macOS (universal):** [ApagaoSolar-macOS.zip](https://github.com/BrunoDNM/Projeto-Solaris/releases/download/v1.0.0/ApagaoSolar-macOS.zip)
+- **Todas as versões:** [Releases](https://github.com/BrunoDNM/Projeto-Solaris/releases)
+
 ## Capturas de tela
 
 | Menu principal | Cinturão das Cinzas |
